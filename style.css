@@ -1,6 +1,6 @@
 :root {
-  --main-color: #b91c1c;   /* 首里城の赤 */
-  --bg-color: #fff8f0;
+  --main-color: #0284c7;   /* エーゲ海の水色（白文字が見やすい濃さ） */
+  --bg-color: #f0f9ff;     /* 爽やかな極薄の水色背景 */
   --text-color: #222222;
 }
 
